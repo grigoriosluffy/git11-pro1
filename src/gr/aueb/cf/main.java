@@ -7,7 +7,9 @@ public class main {
         int b = 20;
         int sum = 0;
 
-
+        public static int sum(int a , int b ){
+            return a+b;
+        }
 
     }
 }
